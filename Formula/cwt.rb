@@ -1,8 +1,8 @@
 class Cwt < Formula
   desc "A TUI tool to manage Git Worktrees for AI coding agents"
   homepage "https://github.com/bucket-robotics/claude-worktree"
-  url "https://rubygems.org/downloads/claude-worktree-0.2.0.gem"
-  sha256 "5610e4d50b22fa8c862760f49a5a456c6899858bc073c35e3591829bb5f1b817"
+  url "https://rubygems.org/downloads/claude-worktree-0.3.0.gem"
+  sha256 "e21c5fd4368c26d56fa081f01db4b811bb0e880d13de53a139f9f4222c337449"
   license "MIT"
 
   depends_on "ruby"
